@@ -6,12 +6,16 @@ TaskFlow is a beginner-friendly Personal Task Manager created for HTML Bootcamp 
 
 ```text
 task-manager/
-|
-|-- index.html
-|-- README.md
-|
-`-- assets/
-    `-- images/
+├── index.html
+├── README.md
+├── css/
+│   └── style.css
+├── assets/
+│   └── images/
+└── screenshots/
+    ├── desktop-view.png
+    ├── mobile-view.png
+    └── tablet-view.png
 ```
 
 ## Features
@@ -26,7 +30,7 @@ task-manager/
 
 ## Technologies
 
-This project uses HTML5 only. It does not use CSS, JavaScript, frameworks, or external libraries.
+This project uses HTML5 and external CSS3. It does not use JavaScript, CSS frameworks, or external libraries.
 
 ## Task Creation Fields
 
