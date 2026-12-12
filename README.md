@@ -1,50 +1,121 @@
-# TaskFlow - Personal Task Manager
+# TaskFlow
 
-TaskFlow is a beginner-friendly Personal Task Manager created for HTML Bootcamp Session #01.
+TaskFlow is a responsive, accessible task-management interface for reviewing work, organizing responsibilities, and planning daily priorities.
+
+![TaskFlow desktop preview](screenshots/desktop-view.png)
+
+## Overview
+
+TaskFlow presents personal and work tasks in a focused dashboard. It includes task summaries, a task-entry interface, category cards, search controls, and a responsive task table that adapts from desktop rows to mobile-friendly cards.
+
+## Features
+
+- Dashboard totals for total, completed, pending, and overdue tasks
+- Task creation fields for title, description, due date, priority, category, status, and reminders
+- Task views with priority and status indicators
+- Search and filter controls for task name, category, and status
+- Personal, education, work, health, and other task categories
+- Responsive layouts for mobile, tablet, and desktop
+- Semantic HTML, labeled form controls, keyboard focus states, and screen-reader labels
+
+## Screenshots
+
+| Desktop | Tablet | Mobile |
+| --- | --- | --- |
+| ![Desktop view](screenshots/desktop-view.png) | ![Tablet view](screenshots/tablet-view.png) | ![Mobile view](screenshots/mobile-view.png) |
+
+## Technology
+
+- HTML5
+- CSS3
+- No build tools or runtime dependencies
+
+This repository is a static front-end prototype. It does not currently include JavaScript or a backend. Form submissions, edit/delete actions, search/filter controls, reminders, and checkbox state changes are visual interactions rather than persistent application behavior.
+
+## Getting Started
+
+### Prerequisites
+
+A modern web browser is required. A local HTTP server is recommended for development.
+
+### Run locally
+
+```bash
+git clone https://github.com/Ali-xcode/task-manager.git
+cd task-manager
+python -m http.server 8080
+```
+
+Open `http://localhost:8080` in your browser.
+
+The application can also be used directly by opening `index.html`, but serving the project over HTTP provides the closest experience to production hosting.
 
 ## Project Structure
 
 ```text
 task-manager/
 ├── index.html
-├── README.md
 ├── css/
 │   └── style.css
+├── screenshots/
+│   ├── desktop-view.png
+│   ├── tablet-view.png
+│   └── mobile-view.png
 ├── assets/
 │   └── images/
-└── screenshots/
-    ├── desktop-view.png
-    ├── mobile-view.png
-    └── tablet-view.png
+└── README.md
 ```
 
-## Features
+## Browser Support
 
-- Header with navigation and profile information
-- Dashboard with total, completed, pending, and overdue task totals
-- Task creation form
-- Task table containing five or more sample tasks
-- Task category descriptions
-- Search and filtering form
-- Footer with application and contact information
+TaskFlow is intended for current versions of:
 
-## Technologies
+- Google Chrome
+- Microsoft Edge
+- Mozilla Firefox
+- Apple Safari
 
-This project uses HTML5 and external CSS3. It does not use JavaScript, CSS frameworks, or external libraries.
+## Deployment
 
-## Task Creation Fields
+Because the project contains only static assets, it can be deployed to any static web host, including GitHub Pages, Cloudflare Pages, Netlify, or an internal web server.
 
-The task creation form includes:
+1. Publish the repository contents.
+2. Configure the site entry point as `index.html`.
+3. Use HTTPS and serve the repository root without URL rewriting.
 
-- Task title
-- Description
-- Due date
-- Priority
-- Category
-- Status
-- Task reminder
-- Submit button
+## Accessibility
 
-## Using the Project
+The interface uses semantic page regions, navigation labels, fieldset and legend groups, associated form labels, table column headers, and visible keyboard focus styles. The mobile task view preserves task labels through `data-label` attributes.
 
-Open `index.html` in a web browser to view the application.
+## Current Limitations
+
+- Task data is hard-coded and is not persisted.
+- Forms are not connected to a backend or data store.
+- Search, filtering, editing, deletion, completion, and reminders do not execute application logic.
+- Browser reloads restore the original interface and sample data.
+
+## Roadmap
+
+Potential production enhancements include:
+
+- JavaScript state management and browser persistence
+- CRUD operations for tasks
+- Server-side storage and authentication
+- Functional search and filtering
+- Due-date notifications and reminder scheduling
+- Automated accessibility and responsive-layout testing
+- CI/CD and deployment automation
+
+## Contributing
+
+Contributions are welcome.
+
+1. Create a focused feature or fix branch.
+2. Keep changes compatible with the existing HTML and CSS structure.
+3. Validate layouts at mobile, tablet, and desktop widths.
+4. Preserve semantic markup and keyboard accessibility.
+5. Submit a pull request with a clear description and screenshots when the UI changes.
+
+## License
+
+No license has been declared for this repository. Use, modification, and distribution rights should be confirmed with the repository owner.
